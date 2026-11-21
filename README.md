@@ -1,5 +1,7 @@
 # Fieldshow
 
+> **Status: parked** (Nov 2026). Not in active development; fixes only if something breaks.
+
 Marching-band music, drill, and show design in one show file.
 
 An agent writes a short JSON intent: a melody, chords, and shapes on the field. Fieldshow arranges a high-school wind and battery score with [music21](https://github.com/cuthbertLab/music21), writes [OpenMarch](https://openmarch.com/) `.om` drill, and serves one page that scrubs the dots against the parts. Uniform and flag notes ride along on that same page.
