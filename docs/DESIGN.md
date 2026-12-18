@@ -6,7 +6,7 @@ A public marching-band workbench. An agent writes the musical idea and the pictu
 
 - Fast iteration: text, MusicXML, and a field image go in. Parts, a `.om` drill file, MIDI, and a scrubbable field come out.
 - No model inside the server. Grok Build, or any other agent, is the glue. `fieldshow prompt-card` is the contract it fills.
-- Deploy the first copy on the LAN host `maximum`.
+- Deploy the first copy on the LAN host `<host>`.
 
 ## Non-goals
 

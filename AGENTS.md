@@ -27,4 +27,4 @@ fieldshow serve --show /tmp/show.json --port 8876
 
 ## Deploy
 
-`maximum` (10.42.0.238), user `mark`, Docker Compose, port 8876. See `docs/ops/deploy-maximum.md`.
+`<host>` (`<server-ip>`), user `mark`, Docker Compose, port 8876. See `docs/ops/deploy-lab-host.md`.

@@ -25,4 +25,4 @@ The sample tune, Gate Fanfare, is original.
 
 OpenMarch's desktop app is separate and AGPL. This repo is MIT and only vendors their Apache-2.0 show schema. See `docs/adr/0002-oss-glue.md`.
 
-The lab copy runs on `maximum` at `http://10.42.0.238:8876/`. Deploy notes: `docs/ops/deploy-maximum.md`.
+The lab copy runs on `<host>` at `http://<server-ip>:8876/`. Deploy notes: `docs/ops/deploy-lab-host.md`.
